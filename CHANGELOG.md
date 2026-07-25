@@ -1,3 +1,9 @@
+## [1.7.4](https://github.com/moontaiworks/fanbox-dl/compare/v1.7.3...v1.7.4) (2026-07-25)
+
+### Bug Fixes
+
+* update due to post.listCreator response data format changed ([0048dc7](https://github.com/moontaiworks/fanbox-dl/commit/0048dc77e94332e0f74fd8dea6162fec7d8e82b2))
+
 ## [1.7.3](https://github.com/moontaiworks/fanbox-dl/compare/v1.7.2...v1.7.3) (2026-07-19)
 
 ### Bug Fixes
