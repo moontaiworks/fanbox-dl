@@ -8,7 +8,9 @@ export interface ListCreatorPostsParams extends PostListParams {
   sort?: PostSort;
 }
 
-export type ListCreatorPostsResult = PostSummary[];
+export interface ListCreatorPostsResult {
+  posts: PostSummary[];
+}
 
 /**
  * List posts for a specific creator.

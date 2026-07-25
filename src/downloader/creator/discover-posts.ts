@@ -37,7 +37,7 @@ export async function discoverCreatorPosts(
     limit,
     sort: "newest",
   } satisfies ListCreatorPostsParams;
-  const posts = await client.listCreatorPosts(listCreatorPostsOptions);
+  const { posts } = await client.listCreatorPosts(listCreatorPostsOptions);
   logger.debug(`Discovered ${posts.length} posts for creator ${creatorId}`);
   if (posts.length < limit) return posts;
 
